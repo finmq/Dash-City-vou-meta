@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DashCity</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="dashInicio.css">
+  <link rel="stylesheet" href="dashNoticias.css">
+  <link rel="stylesheet" href="dashComercio.css">
+  <link rel="stylesheet" href="dashUrgencias.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/icone.png">
+
+  <!-- FontAwesome e Chart.js -->
+  <script src="https://kit.fontawesome.com/a2e0e6f4a0.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Scripts -->
+  <script src="dashInicio.js" defer></script>
+  <script src="dashNoticias.js" defer></script>
+  <script src="dashComercio.js" defer></script>
+  <script src="dashUrgencias.js" defer></script>
+</head>
+<body>
+
+  <!-- Header comum -->
+  <header>
+    <h1 class="logo">DASHCITY</h1>
+    <nav aria-label="Menu principal">
+      <a href="#inicio" class="nav-link">Início</a>
+      <a href="#noticias" class="nav-link">Notícias</a>
+      <a href="#comercio" class="nav-link">Social</a>
+      <a href="#urgencias" class="nav-link">Urgências</a>
+      <a href="#">Configurações</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Início -->
+    <section id="inicio">
+      <h2>Bem-vindo!</h2>
+      <h3>Veja Mativuna</h3>
+      <!-- Conteúdos de Clima, Transporte, Trânsito aqui -->
+    </section>
+
+    <!-- Notícias -->
+    <section id="noticias">
+      <h2>Últimas Notícias</h2>
+      <div id="highlight-container"></div>
+      <div id="news-container"></div>
+    </section>
+
+    <!-- Comércio -->
+    <section id="comercio">
+      <h2>COMÉRCIO</h2>
+      <div class="categorias">
+        <button class="categoria ativa" data-categoria="tudo">Todos</button>
+        <button class="categoria" data-categoria="restaurantes">🍽️ Restaurantes</button>
+        <button class="categoria" data-categoria="lojas">🛍️ Lojas</button>
+        <button class="categoria" data-categoria="servicos">💇 Serviços</button>
+      </div>
+      <section class="anuncios">
+        <!-- Cards de restaurantes, lojas e serviços aqui -->
+      </section>
+    </section>
+
+    <!-- Urgências -->
+    <section id="urgencias">
+      <h2>Urgências</h2>
+      <aside class="leftbar">
+        <!-- Canais: Avisos Urgentes e Comunidade -->
+      </aside>
+      <div class="content">
+        <!-- Conteúdos de avisos, posts, enquetes etc. -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer comum -->
+  <footer>
+    <p>© 2025 DashCity - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

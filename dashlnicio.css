@@ -1,0 +1,212 @@
+/* Paleta: Azul escuro, azul claro, verde, laranja e tons neutros */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background-color: #f4f6f7;
+  color: #2c3e50;
+  line-height: 1.5;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #273746;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #f39c12;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #f39c12;
+}
+
+/* Tela de boas-vindas */
+.welcome-section {
+  height: 35vh;
+  background: rgba(52, 152, 219, 0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.welcome-message h1 {
+  font-size: 2.5rem;
+  color: #273746;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.section-title {
+  text-align: center;
+  margin: 2rem 0 1rem;
+  font-size: 1.6rem;
+  color: #273746;
+}
+
+/* Dashboard */
+.dashboard-section {
+  background: #fff;
+  margin: 1.2rem auto;
+  width: 60%;
+  border-left: 6px solid #3498db;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 1.2rem 1.5rem;
+  transition: transform 0.2s ease-in-out;
+}
+
+.dashboard-section:hover {
+  transform: scale(1.01);
+}
+
+.clima {
+  border-left-color: #3498db;
+}
+.transporte {
+  border-left-color: #2ecc71;
+}
+.transito {
+  border-left-color: #f39c12;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.8rem;
+}
+
+.icon {
+  font-size: 1.4rem;
+  color: inherit;
+}
+
+.section-header h3 {
+  color: #273746;
+  font-size: 1.2rem;
+}
+
+.data-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.data-container.small canvas {
+  max-width: 320px;
+  width: 100%;
+  height: 160px;
+}
+
+.info {
+  flex: 1;
+  min-width: 180px;
+}
+
+.info p {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  color: #2c3e50;
+}
+
+/* Indicadores numéricos */
+.indicator {
+  margin-top: 1rem;
+}
+
+.indicator p {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-bar {
+  background: #ecf0f1;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar div {
+  height: 100%;
+  transition: width 1s ease-in-out;
+  border-radius: 4px;
+}
+
+.progress-bar.blue div {
+  background: #3498db;
+}
+.progress-bar.green div {
+  background: #2ecc71;
+}
+.progress-bar.orange div {
+  background: #f39c12;
+}
+
+/* Rodapé */
+footer {
+  background-color: #273746;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  margin-top: 2rem;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .dashboard-section {
+    width: 90%;
+  }
+
+  .data-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .info {
+    min-width: 100%;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .welcome-message h1 {
+    font-size: 2rem;
+  }
+}

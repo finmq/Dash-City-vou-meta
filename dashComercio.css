@@ -1,0 +1,194 @@
+/* ================================
+   ESTILO GERAL
+=================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ================================
+   CABEÇALHO
+=================================== */
+header {
+  background-color: #2b3a47;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 40px;
+}
+
+.logo {
+  color: #ff9f1c;
+  font-weight: 800;
+  font-size: 1.5em;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: #ff9f1c;
+}
+
+/* ================================
+   TÍTULO PRINCIPAL
+=================================== */
+.titulo-secao {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 2em;
+  color: #222;
+  text-transform: uppercase;
+}
+
+/* ================================
+   BOTÕES DE CATEGORIAS
+=================================== */
+.categorias {
+  text-align: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.categoria {
+  border: none;
+  background-color: #e4e4e4;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 5px;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.categoria:hover,
+.categoria.ativa {
+  background-color: #ff9f1c;
+  color: #fff;
+}
+
+/* ================================
+   CARDS DE ESTABELECIMENTOS
+=================================== */
+.anuncios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  padding: 20px 60px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.info {
+  padding: 15px;
+}
+
+.info h3 {
+  margin: 0;
+  color: #222;
+  font-size: 1.2em;
+}
+
+.info p {
+  margin: 10px 0;
+  color: #555;
+}
+
+.local {
+  display: block;
+  font-size: 0.9em;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* ================================
+   RODAPÉ
+=================================== */
+footer {
+  background-color: #2b3a47;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9em;
+}
+
+/* ================================
+   RESPONSIVIDADE
+=================================== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    margin: 8px 10px 0 0;
+    display: inline-block;
+  }
+
+  .anuncios {
+    padding: 20px;
+  }
+
+  .titulo-secao {
+    font-size: 1.7em;
+  }
+}
+
+@media (max-width: 480px) {
+  .titulo-secao {
+    font-size: 1.5em;
+  }
+
+  .categoria {
+    padding: 8px 15px;
+    font-size: 0.9em;
+  }
+
+.card {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+  footer {
+    font-size: 0.8em;
+  }
+}
